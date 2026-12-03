@@ -12,6 +12,6 @@ My classwork from [BIMM143 at UC San Diego](https://bioboot.github.io/bimm143_F2
 - Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/Class13Final.md)
 - Class 13: [RNA-Seq mini project](Class13/Class14.html)
 - Class 15: [Essential UNIX for bioinformatics](Class15/Class15.md)
-- Class 16: [Analyzing sequencing data in the cloud](Class16/Class16.md)
+- Class 16: [Analyzing sequencing data in the cloud](Class16/Class%2016.md)
 - Class 17: [Genome informatics and high throughput sequencing](Class17/Class17.md)
 - Class 19: [Investigating pertussis resurgence mini-project](Class19/Class19.md)
