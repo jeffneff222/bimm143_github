@@ -1,7 +1,3 @@
----
-layout: default
-permalink: /class06/complete/
----
 
 # Class 6: R functions
 Jesse (911)
