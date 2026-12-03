@@ -117,7 +117,7 @@ arguments** (i.e. inputs I must give that don’t have a default value)
 sample(x=1:10, size=4)
 ```
 
-    [1] 6 9 2 1
+    [1] 9 3 7 4
 
 We can use this with “A” “C” “G” and “T” as input x to make random
 nucleotide sequences:
@@ -126,7 +126,7 @@ nucleotide sequences:
 sample(c("A","T","C","G"), size=15, replace=TRUE)
 ```
 
-     [1] "A" "C" "C" "C" "C" "C" "T" "C" "G" "A" "G" "G" "T" "C" "T"
+     [1] "A" "A" "C" "A" "A" "C" "T" "G" "G" "T" "A" "A" "T" "A" "A"
 
 Cool! We have a workings snipet of code that does something useful! This
 can serve as the “body” of our first `generate_dna()` function.
@@ -141,7 +141,7 @@ generate_dna <- function(len){
 generate_dna(6)
 ```
 
-    [1] "C" "C" "G" "C" "C" "T"
+    [1] "C" "A" "T" "G" "T" "G"
 
 > **Q2b.** Your second version should optionally be able to return
 > either a multi-element vector of single character nucleotides (as
@@ -188,19 +188,19 @@ return(s)
 generate_dna(6, collapse=F)
 ```
 
-    [1] "C" "T" "T" "G" "A" "T"
+    [1] "T" "T" "T" "A" "G" "G"
 
 ``` r
 generate_dna(6, collapse=T)
 ```
 
-    [1] "GGAGTT"
+    [1] "CGGCGC"
 
 ``` r
 generate_dna(6)
 ```
 
-    [1] "C" "C" "T" "G" "C" "T"
+    [1] "A" "T" "A" "G" "A" "A"
 
 > **Q2c:**Finally, create a final version of your function that prints
 > out a FASTA format sequence with an id line indicating the sequence
@@ -236,13 +236,13 @@ x <- generate_dna(10, fasta=T)
 ```
 
     length10
-    GGTTATTTTC
+    AAGCCAATTG
 
 ``` r
 x
 ```
 
-    [1] "length10\nGGTTATTTTC"
+    [1] "length10\nAAGCCAATTG"
 
 ## A new generate protein function
 
@@ -278,7 +278,7 @@ x <- generate_protein(6, fasta=TRUE)
 ```
 
     >len6
-    PANMCE 
+    QIHWNV 
      
 
 > **Q4.** Adapt and use your generate_protein() function to generate a
@@ -292,7 +292,7 @@ x<-generate_protein(6, fasta=T)
 ```
 
     >len6
-    TAHESC 
+    PHWFAF 
      
 
 ``` r
@@ -300,7 +300,7 @@ x<-generate_protein(7, fasta=T)
 ```
 
     >len7
-    RRRAWMS 
+    FHVNLQW 
      
 
 ``` r
@@ -308,7 +308,7 @@ x<-generate_protein(8, fasta=T)
 ```
 
     >len8
-    AEIIKFEW 
+    VQKRYVLQ 
      
 
 ``` r
@@ -316,7 +316,7 @@ x<-generate_protein(9, fasta=T)
 ```
 
     >len9
-    CDHSMWVED 
+    TLPSIRYKT 
      
 
 ``` r
@@ -324,7 +324,7 @@ x<-generate_protein(10, fasta=T)
 ```
 
     >len10
-    TPYHFWHTTS 
+    NAFKIRICLK 
      
 
 ``` r
@@ -332,7 +332,7 @@ x<-generate_protein(11, fasta=T)
 ```
 
     >len11
-    EEPDTMQGHLW 
+    LNVFRQKPGLQ 
      
 
 ``` r
@@ -340,7 +340,7 @@ x<-generate_protein(12, fasta=T)
 ```
 
     >len12
-    LPEDPYADWWKC 
+    RGQQQIWFRLEN 
      
 
 ``` r
@@ -348,7 +348,7 @@ x<-generate_protein(13, fasta=T)
 ```
 
     >len13
-    SNDFPQECWECHK 
+    NWPVKLQICNVMN 
      
 
 We can do this with a `for()` loop.
@@ -378,28 +378,28 @@ for(len in 6:13){
 ```
 
     >len6
-    SEHYYK 
+    TLFGTG 
      
     >len7
-    KTCSKSL 
+    GNYMNIQ 
      
     >len8
-    IVVYPNRY 
+    YVWQKCSC 
      
     >len9
-    SRQEMGIDW 
+    NTDVPACGG 
      
     >len10
-    CVLMCTRTKW 
+    TEVAWNLISY 
      
     >len11
-    RNTAFWFTSKL 
+    DMGVWEEHKMS 
      
     >len12
-    FIHQFWLQVIFS 
+    VNCDYQWNWAMY 
      
     >len13
-    NPDDKQGMKCGKI 
+    QCHGSTGLKMQGC 
      
 
 ``` r
@@ -407,33 +407,33 @@ sapply(6:13, generate_protein, fasta=T)
 ```
 
     >len6
-    QAHYNI 
+    QAEFSV 
      
     >len7
-    TNFQNQN 
+    LERCPET 
      
     >len8
-    WCKFFRGG 
+    DFQCHVTR 
      
     >len9
-    DVEKILKQI 
+    KTRPQKYKV 
      
     >len10
-    ADAMCWWGEF 
+    CAYLGMPDFC 
      
     >len11
-    NHCFQKKKWWL 
+    HEHNQAIYDDR 
      
     >len12
-    KWGAWTWMDSWQ 
+    FGKVLDPTWYDA 
      
     >len13
-    KRFNLHRMQNSHY 
+    ILCPCFNFIFCPF 
      
 
-    [1] ">len6\nQAHYNI"         ">len7\nTNFQNQN"        ">len8\nWCKFFRGG"      
-    [4] ">len9\nDVEKILKQI"      ">len10\nADAMCWWGEF"    ">len11\nNHCFQKKKWWL"  
-    [7] ">len12\nKWGAWTWMDSWQ"  ">len13\nKRFNLHRMQNSHY"
+    [1] ">len6\nQAEFSV"         ">len7\nLERCPET"        ">len8\nDFQCHVTR"      
+    [4] ">len9\nKTRPQKYKV"      ">len10\nCAYLGMPDFC"    ">len11\nHEHNQAIYDDR"  
+    [7] ">len12\nFGKVLDPTWYDA"  ">len13\nILCPCFNFIFCPF"
 
 **Be sure to format your results in FASTA format ready to paste or
 upload as a query to NCBI Blastp.**
