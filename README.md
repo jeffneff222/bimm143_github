@@ -7,7 +7,7 @@ My classwork from [BIMM143 at UC San Diego](https://bioboot.github.io/bimm143_F2
 - Class 07: [Introduction to machine learning for Bioinformatics 1](Class07/Class%207)
 - Class 08: [Unsupervised learning mini-project](Class08/Untitled.md)
 - Class 09: [Structural Bioinformatics (pt1)](Class09/Class%2009.html)
-- Class 10: [Candy Mini-Project](Class10/Class_9.html)
+- Class 10: [Candy mini-project](Class10/Class_9.md)
 - Class 11: [Structural Bioinformatics (pt2 AlphaFold)](Class11/Class11.md)
 - Class 12: [Transcriptomics, RNA-Seq analysis, and the interpretation of gene lists](Class12/Class12.md)
 - Class 13: [RNA-Seq mini project](Class13/Class13.md)
