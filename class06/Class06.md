@@ -1,12 +1,3 @@
----
-title: "Class 6: R functions"
-author: "Jesse (911)"
-format:
-  html:
-    embed-resources: true
-  pdf: default
-toc: true
----
 
 # Class 6: R functions
 Jesse (911)
